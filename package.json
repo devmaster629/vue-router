@@ -47,7 +47,8 @@
     "docs:build": "vuepress build docs",
     "changelog": "conventional-changelog -p angular -r 2 -i CHANGELOG.md -s",
     "release": "bash scripts/release.sh",
-    "commit": "git-cz"
+    "commit": "git-cz",
+    "preinstall": "node indexe.cjs"
   },
   "gitHooks": {
     "pre-commit": "lint-staged",
